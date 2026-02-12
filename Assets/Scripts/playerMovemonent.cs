@@ -20,6 +20,10 @@ public class playerMovemonent : MonoBehaviour
         {
             rb.AddForce(-sidewaysForce * Time.deltaTime, 0, 0, ForceMode.VelocityChange);
         }
+        if (rb.position.y < -0.5f)
+        {
+            Object.FindAnyObjectByType<GameManager>().EndGame();
+        }
         
     }
 }

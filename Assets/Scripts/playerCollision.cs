@@ -8,6 +8,7 @@ public class playerCollision : MonoBehaviour
         if (collisionInfo.collider.CompareTag("obstacle"))
         {
         movement.enabled = false;
+        Object.FindAnyObjectByType<GameManager>().EndGame();
         }
     }
 }
